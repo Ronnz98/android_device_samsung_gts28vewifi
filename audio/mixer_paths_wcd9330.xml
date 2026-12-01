@@ -2521,6 +2521,55 @@
     </path>
     <!-- end of Factory Scenario cp2-->	
 
+    <!-- Standard QCOM HAL fallback aliases for RT5659 paths -->
+    <path name="audio-playback-voip">
+        <ctl name="QUAT_MI2S_RX Audio Mixer MultiMedia2" value="1" />
+    </path>
+
+    <path name="audio-record-voip">
+        <ctl name="MultiMedia2 Mixer QUAT_MI2S_TX" value="1" />
+    </path>
+
+    <path name="low-latency-record-voip">
+        <ctl name="MultiMedia5 Mixer QUAT_MI2S_TX" value="1" />
+    </path>
+
+    <path name="headphones">
+        <path name="headset" />
+    </path>
+
+    <path name="handset-mic">
+        <path name="rec-main-mic" />
+    </path>
+
+    <path name="speaker-mic">
+        <path name="rec-main-mic" />
+    </path>
+
+    <path name="camcorder-mic">
+        <path name="rec-main-mic" />
+    </path>
+
+    <path name="voice-rec-mic">
+        <path name="vr-main-mic" />
+    </path>
+
+    <path name="headset-mic">
+        <path name="rec-headset-mic" />
+    </path>
+
+    <path name="unprocessed-mic">
+        <path name="rec-main-mic" />
+    </path>
+
+    <path name="unprocessed-stereo-mic">
+        <path name="rec-stereo-mic" />
+    </path>
+
+    <path name="unprocessed-headset-mic">
+        <path name="rec-headset-mic" />
+    </path>
+
     <path name="dummy">
     </path>
 
