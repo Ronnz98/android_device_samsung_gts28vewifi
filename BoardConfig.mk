@@ -22,7 +22,11 @@ DEVICE_PATH := device/samsung/gts210vewifi
 TARGET_OTA_ASSERT_DEVICE := gts210vewifi
 
 # Kernel
-TARGET_KERNEL_CONFIG := gts210vewifi_defconfig
+TARGET_KERNEL_CONFIG := \
+    gki_defconfig \
+    gts210vewifi_gki.fragment \
+    gts210vewifi_bringup_trim.fragment
+TARGET_KERNEL_DTB := qcom/msm8976-samsung-gts210vewifi.dtb
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
