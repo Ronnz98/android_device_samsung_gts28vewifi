@@ -14,9 +14,9 @@
 # limitations under the License.
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_gts210vewifi.mk
+    $(LOCAL_DIR)/lineage_gts28vewifi.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_gts210vewifi-user \
-    lineage_gts210vewifi-userdebug \
-    lineage_gts210vewifi-eng
+    lineage_gts28vewifi-user \
+    lineage_gts28vewifi-userdebug \
+    lineage_gts28vewifi-eng
