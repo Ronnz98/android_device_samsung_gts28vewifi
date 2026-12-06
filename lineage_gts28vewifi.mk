@@ -18,25 +18,25 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base.mk)
 
-# Inherit from gts210vewifi device
-$(call inherit-product, device/samsung/gts210vewifi/device.mk)
+# Inherit from gts28vewifi device
+$(call inherit-product, device/samsung/gts28vewifi/device.mk)
 
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_tablet_wifionly.mk)
 
 # Device identifier. This must come after all inclusions
-PRODUCT_DEVICE := gts210vewifi
-PRODUCT_NAME := lineage_gts210vewifi
+PRODUCT_DEVICE := gts28vewifi
+PRODUCT_NAME := lineage_gts28vewifi
 PRODUCT_BRAND := samsung
-PRODUCT_MODEL := SM-T813
+PRODUCT_MODEL := SM-T713
 PRODUCT_MANUFACTURER := samsung
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 # Use the latest approved GMS identifiers
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="gts210vewifixx-user 7.0 NRD90M T813XXS2BRC2 release-keys" \
-    BuildSystemDesc="gts210vewifixx-user 7.0 NRD90M T813XXS2BRC2 release-keys" \
-    BuildFingerprint=samsung/gts210vewifixx/gts210vewifi:7.0/NRD90M/T813XXS2BRC2:user/release-keys \
-    DeviceProduct=gts210vewifixx \
-    SystemName=gts210vewifixx
+    BuildDesc="gts28vewifixx-user 7.0 NRD90M T713XXS2BRC2 release-keys" \
+    BuildSystemDesc="gts28vewifixx-user 7.0 NRD90M T713XXS2BRC2 release-keys" \
+    BuildFingerprint=samsung/gts28vewifixx/gts28vewifi:7.0/NRD90M/T713XXS2BRC2:user/release-keys \
+    DeviceProduct=gts28vewifixx \
+    SystemName=gts28vewifixx
