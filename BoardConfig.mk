@@ -16,20 +16,20 @@
 # inherit from common msm8976-common
 -include device/samsung/msm8976-common/BoardConfigCommon.mk
 
-DEVICE_PATH := device/samsung/gts210vewifi
+DEVICE_PATH := device/samsung/gts28vewifi
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := gts210vewifi
+TARGET_OTA_ASSERT_DEVICE := gts28vewifi
 
 # Kernel
 TARGET_KERNEL_CONFIG := \
     gki_defconfig \
-    gts210vewifi_gki.fragment \
-    gts210vewifi_bringup_trim.fragment
-TARGET_KERNEL_DTB := qcom/msm8976-samsung-gts210vewifi.dtb
+    gts28vewifi_gki.fragment \
+    gts28vewifi_bringup_trim.fragment
+TARGET_KERNEL_DTB := qcom/msm8976-samsung-gts28vewifi.dtb
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 
 # inherit from the proprietary version
--include vendor/samsung/gts210vewifi/BoardConfigVendor.mk
+-include vendor/samsung/gts28vewifi/BoardConfigVendor.mk
